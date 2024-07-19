@@ -56,9 +56,9 @@
 > [!NOTE]  
 > We will not be covering these topics together in the workshop, but they may be helpful to you as you start performing microbial genomic analyses on your own system.
 
-### Section E1 - [Basic Shell Programming](E1-Basic-shell-programming.md)
+### Section E1 - [Basic Shell Programming](E1-Basic-shell-programming)
 
-### Section E2 - [Using Mac or Windows for Bioinformatics](E2-Using-Mac-or-Windows-Natively.md) 
+### Section E2 - [Using Mac or Windows for Bioinformatics](E2-Using-Mac-or-Windows-Natively) 
 
 ---
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
