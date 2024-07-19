@@ -100,7 +100,7 @@ We are going to use software in mamba environments for several exercies in the r
 ### A. `assembly` Environment
 
 ```
-micromamba create \
+micromamba create -y \
   -n assembly \
   -c conda-forge \
   -c bioconda \
@@ -113,7 +113,7 @@ micromamba create \
 ### B. `annotation` Environment
 
 ```
-micromamba create \
+micromamba create -y \
   -n annotation \
   -c conda-forge \
   -c bioconda \
@@ -145,7 +145,7 @@ micromamba create \
 ### C. `alignment` Environment
 
 ```
-micromamba create \
+micromamba create -y \
   -n alignment \
   -c conda-forge \
   -c bioconda \
@@ -184,7 +184,7 @@ micromamba create \
 ### D. `phylogenetics` Environment
 
 ```
-micromamba create \
+micromamba create -y \
   -n phylogenetics \
   -c conda-forge \
   -c bioconda \
