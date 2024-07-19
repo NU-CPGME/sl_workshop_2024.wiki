@@ -15,6 +15,8 @@ Now we'll generate a _de novo_ whole genome assembly from our trimmed reads. For
 Activate mamba environment if you haven't already.
 
 ```Shell
+micromamba deactivate
+
 micromamba activate assembly
 ```
 

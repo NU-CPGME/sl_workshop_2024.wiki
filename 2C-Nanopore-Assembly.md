@@ -19,6 +19,8 @@ cat PA_nanopore_pt1.fastq.gz PA_nanopore_pt2.fastq.gz > PA_nanopore.fastq.gz
 ##  2. Create the nanopore micromamba environment
 
 ```
+micromamba deactivate
+
 micromamba create -y \
   -n nanopore \
   -c conda-forge \
@@ -44,7 +46,9 @@ Filtlong outputs the filtered reads to STDOUT, so we'll capture that output with
 
 ```
 micromamba activate nanopore
+```
 
+```
 filtlong \
   --min_length 1000 \
   --keep_percent 95 \

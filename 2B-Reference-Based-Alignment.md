@@ -19,8 +19,15 @@ We'll start with alignment of the _S. pyogenes_ reads against the reference geno
 **Commands**
 
 ```Shell
+micromamba deactivate
+
 micromamba activate alignment
 ```
+
+``` Shell
+cd ~/sl_workshop_2024/demo_data
+```
+
 
 ```Shell
 snippy \
@@ -264,7 +271,7 @@ The file also includes the columns "GFF_FEATURE", "REF_CODON", "REF_AA", "ALT_CO
 You can look at bam-formatted alignment files right in your Terminal using the command 
 
 ```Shell
-samtools view COV1650.trimmed.sorted.bam | less
+samtools view COV1650.trimmed_sorted.bam | less
 ```
 
 We're piping the output to `less` or else you'll fill your Terminal with thousands of lines. Hit `q` to exit when you're done.
@@ -275,7 +282,7 @@ We're piping the output to `less` or else you'll fill your Terminal with thousan
 
 An easier way to visualize aligments in bam files is to use Tablet:
 
-1. Open Tablet from your program menu in the bottom left hand corner. Use the "Open Assembly" button in the to left to select your files. To view an alignment file, you'll need to give Tablet two files: 1) the alignment bam file,  COV1650.trimmed.sorted.bam (make sure its .bai index file is in the same directory as the .bam file) and 2) the reference fasta sequence we used, nCoV-2019.reference.fasta.
+1. Open Tablet from "Other" in your program menu in the bottom left hand corner. Use the "Open Assembly" button in the to left to select your files. To view an alignment file, you'll need to give Tablet two files: 1) the alignment bam file,  COV1650.trimmed_sorted.bam (make sure its .bai index file is in the same directory as the .bam file) and 2) the reference fasta sequence we used, nCoV-2019.reference.fasta.
 
     <img src="images/tablet_select.png" width="100%" />
 

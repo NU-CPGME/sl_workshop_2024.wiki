@@ -104,8 +104,6 @@ We will apply simple concepts of coalescence and phylodynamics to analyze popula
 1. Use the ML tree and metadata including dates to generate a temporal tree and coalescence analysis using ML approach.
 
   ``` Shell
-  cd ~/sl_workshop_2024/demo_data/Phylodynamics
-  
   treetime \
     --confidence \
     --relax 1.0 0.5 \
