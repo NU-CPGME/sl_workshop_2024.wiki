@@ -1,10 +1,10 @@
 <img src="images/pathogen-Havey-igh-twitter-header1.jpg" width="100%" />
 
-<a href="https://sierraleonescience.org/" target="_blank" rel="noopener noreferrer"><h1 style="text-align: center;">First International West Africa Symposium & Workshops on Infectious Disease</h1></a>
+<h1 style="text-align: center;"><a href="https://sierraleonescience.org/" target="_blank" rel="noopener noreferrer">First International West Africa Symposium & Workshops on Infectious Disease</a></h1>
 
 <h1 style="text-align: center;">PATHOGEN GENOMICS WORKSHOP</h1>
 
-<a href="https://github.com/NU-CPGME/sl_workshop_2024/wiki"><h1 style="text-align: center;">bit.ly/SL-workshop</h2></a>
+<h1 style="text-align: center;"><a href="https://github.com/NU-CPGME/sl_workshop_2024/wiki">bit.ly/SL-workshop</a></h2>
 
 ### Freetown, Sierra Leone
 
