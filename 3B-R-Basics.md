@@ -92,7 +92,9 @@ Using dplyr we can generate pipelines with `%>%` that allow us to perform variou
 ### Filtering 
 
 ``` r
-mpg_new<-mpg%>%filter(year>2006)
+mpg_new <- mpg %>% 
+	filter(year>2006)
+
 dim(mpg_new)
 ```
 
@@ -242,6 +244,7 @@ ggplot(data = mpg) +
 We will analyze the spatio-temporal distribution of our sequences. 
 
 ``` r
+library(tidyverse)
 library(treeio)
 library(ggtree)
 library(ape)
@@ -250,7 +253,6 @@ library(RColorBrewer)
 library(lubridate)
 library(ape)
 library(TreeTools)
-library(phylotools)
 library(RColorBrewer)
 library(ggpubr)
 ```
@@ -343,7 +345,7 @@ Now, we will visualize our temporal tree.
 Read the tree
 
 ``` r
-time_tree <- read.nexus("~/sl_workshop_2024/demo_data/Phylodynamics/timetree_out/timetree.nexus")
+time_tree <- read.nexus("~/sl_workshop_2024/demo_data/phylo_data/timetree_out/timetree.nexus")
 
 TreeData <- as.data.frame(as_tibble(time_tree))
 
@@ -372,8 +374,8 @@ p <- ggtree(time_tree, options(ignore.negative.edge=TRUE)) %<+% Metadata_Tree +
 p + geom_fruit(
     geom = geom_tile,
     mapping = aes(fill = region),
-    width = 0.1, 
-    offset = 0.2) +
+    width = 0.01, 
+    offset = 0.1) +
   scale_fill_lancet()
 ```
 
@@ -393,7 +395,7 @@ p1 <- ggtree(time_tree,
 p1 + geom_fruit(
     geom = geom_tile,
     mapping = aes(fill = region),
-    width = 0.1, 
+    width = 0.02, 
     offset = 0.1) +
   scale_fill_lancet()
 ```
