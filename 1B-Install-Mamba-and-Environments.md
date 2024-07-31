@@ -108,6 +108,33 @@ micromamba create -y \
   fastqc quast fastp spades
 ```
 
+####In case of a weak internet connection, you may try the following codes in the order provided. 
+
+```
+micromamba create -y -n assembly -c conda-forge -c bioconda -c defaults
+```
+
+```
+micromamba activate assembly
+```
+
+```
+micromamba install -y -n assembly -c bioconda fastqc
+```
+
+```
+micromamba install -y -n assembly -c bioconda quast
+```
+
+```
+micromamba install -y -n assembly -c bioconda fastp
+```
+
+```
+micromamba install -y -n assembly -c bioconda spades
+```
+
+
 ---
 
 ### B. `annotation` Environment
